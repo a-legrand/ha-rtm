@@ -1,0 +1,36 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "RTM - Transport type",
+        "data": {
+          "line_type": "Transport type"
+        }
+      },
+      "line": {
+        "title": "Choose a line",
+        "data": {
+          "line_id": "Line"
+        }
+      },
+      "direction": {
+        "title": "Choose a direction",
+        "data": {
+          "direction_id": "Direction"
+        }
+      },
+      "stop": {
+        "title": "Choose a stop",
+        "data": {
+          "stop_id": "Stop"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to connect to RTM API"
+    },
+    "abort": {
+      "already_configured": "This stop is already configured"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "domain": "rtm",
+  "name": "RTM",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "",
+  "requirements": [],
+  "version": "0.1.0"
+}
